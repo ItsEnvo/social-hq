@@ -19,13 +19,14 @@ const NAV = [
   { href: "/best-times", label: "Best Times", icon: "⏰" },
   { href: "/scripts", label: "Scripts", icon: "🎬" },
   { href: "/links", label: "Link Hub", icon: "🔗" },
+  { href: "/clips", label: "Clip Studio", icon: "✂️" },
 ];
 
 const BOTTOM_NAV = [
   { href: "/", label: "Home", icon: "📊" },
   { href: "/today", label: "Today", icon: "☀️" },
   { href: "/pipeline", label: "Pipeline", icon: "🎬" },
-  { href: "/scripts", label: "Scripts", icon: "📝" },
+  { href: "/clips", label: "Clips", icon: "✂️" },
 ];
 
 export default function MobileLayout({ children }: { children: React.ReactNode }) {
