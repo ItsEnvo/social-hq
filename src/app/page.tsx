@@ -15,7 +15,7 @@ export default function Dashboard() {
       <div style={{ marginBottom: 24 }}>
         <div style={{ fontSize: 10, fontWeight: 800, letterSpacing: ".12em", color: "rgba(59,130,246,.5)", textTransform: "uppercase" }}>DASHBOARD</div>
         <div style={{ fontSize: 24, fontWeight: 900, color: "#fff", marginTop: 4 }}>Social Media Command Center</div>
-        <div style={{ fontSize: 12, color: "rgba(199,214,255,.4)", marginTop: 4 }}>11 accounts across 6 platforms · 4 brands</div>
+        <div style={{ fontSize: 12, color: "rgba(199,214,255,.4)", marginTop: 4 }}>14 accounts across 8 platforms · 5 brands — LIVE DATA</div>
       </div>
 
       {/* Stats */}

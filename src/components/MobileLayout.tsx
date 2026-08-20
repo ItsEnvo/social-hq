@@ -20,6 +20,7 @@ const NAV = [
   { href: "/scripts", label: "Scripts", icon: "🎬" },
   { href: "/links", label: "Link Hub", icon: "🔗" },
   { href: "/clips", label: "Clip Studio", icon: "✂️" },
+  { href: "/connections", label: "Connections", icon: "🔌" },
 ];
 
 const BOTTOM_NAV = [
